@@ -1,5 +1,6 @@
 # /icentral/.gitignore
 node_modules/
+pasted_content/
 .env
 dist/
 build/
